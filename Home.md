@@ -1,6 +1,7 @@
-![How to run detection and tracking](https://github.com/Kedriik/object_tracking/blob/master/HowToRunDetector.png)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/gWXID83PlLI/0.jpg)](http://www.youtube.com/watch?v=gWXID83PlLI "Video Title")
+
 ***
-https://youtu.be/gWXID83PlLI
+![How to run object tracking](https://github.com/Kedriik/object_tracking/blob/master/HowToRunDetector.png)
 ***
 1. Select video,
 2. Pause video on frame with only desired object to track visible (TODO)
